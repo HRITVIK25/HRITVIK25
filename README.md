@@ -1,12 +1,51 @@
-# 💫 About Me:
-👋 Hey, I'm Hritvik!<br>💻 Proficient in MERN stack &FastAPI(Python)<br>🚀 Passionate about startups and learning new technology<br>🌱 Reach out to me at hritviktayal74@gmail.com<br>🤝 Let's create something awesome together!
+# Hi, I'm Hritvik Tayal 👋
 
+Computer Science Engineering student interested in building practical, scalable software and working with ambitious startups.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/hritvik-tayal) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hritviktayal74@gmail.com) 
+- 🔭 Building full-stack applications with the **MERN stack** and **FastAPI**
+- 🤖 Exploring AI-powered systems, RAG, agentic workflows, and knowledge-base search
+- 🌱 Actively learning new technologies and improving production engineering skills
+- 🎯 Interested in software engineering opportunities at innovative startups
+- 📫 Reach me at [hritviktayal74@gmail.com](mailto:hritviktayal74@gmail.com)
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+## Featured Projects
 
+- [AI Ticket Frontend](https://github.com/HRITVIK25/AI_ticket_FE) — React and Material UI support platform with AI-generated ticket responses and role-based management.
+- [AI Ticket Backend](https://github.com/HRITVIK25/AI_ticket_BE) — FastAPI backend for AI support tickets with RAG, vector search, and role-based access control.
+- [Ride Booking App](https://github.com/HRITVIK25/Ride-Booking-App) — MERN ride-booking platform with real-time tracking, live ride matching, Socket.io, JWT, and Google Maps.
+- [Chatter App](https://github.com/HRITVIK25/Chatter-App) — Real-time MERN chat application with presence, Socket.io, JWT authentication, Zustand, and Tailwind CSS.
+- [Video Content Management API](https://github.com/HRITVIK25/Video-Content-Management-API) — Scalable Node.js video platform API with JWT authentication, uploads, Cloudinary, and playlists.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Tech Stack
+
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+**Backend & Database**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+**Tools & Platforms**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hritvik-tayal)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/hritviktayal)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hritviktayal74@gmail.com)
