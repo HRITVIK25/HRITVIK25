@@ -5,7 +5,7 @@ AI Engineer and Full-Stack Engineer focused on building practical AI-powered pro
 - 🔭 Building full-stack applications with the **MERN stack** and **FastAPI**
 - 🤖 Working with AI-powered systems, RAG, agentic workflows, and knowledge-base search
 - 🌱 Actively learning new technologies and improving production engineering skills
-- 🎯 Interested in software engineering opportunities at innovative startups
+- 🎯 Interested in software engineering opportunities at innovative startups and companies
 - 📫 Reach me at [hritviktayal74@gmail.com](mailto:hritviktayal74@gmail.com)
 
 ## Featured Projects
