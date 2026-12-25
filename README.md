@@ -1,9 +1,9 @@
 # Hi, I'm Hritvik Tayal 👋
 
-Computer Science Engineering student interested in building practical, scalable software and working with ambitious startups.
+AI Engineer and Full-Stack Engineer focused on building practical AI-powered products and scalable web applications.
 
 - 🔭 Building full-stack applications with the **MERN stack** and **FastAPI**
-- 🤖 Exploring AI-powered systems, RAG, agentic workflows, and knowledge-base search
+- 🤖 Working with AI-powered systems, RAG, agentic workflows, and knowledge-base search
 - 🌱 Actively learning new technologies and improving production engineering skills
 - 🎯 Interested in software engineering opportunities at innovative startups
 - 📫 Reach me at [hritviktayal74@gmail.com](mailto:hritviktayal74@gmail.com)
@@ -37,15 +37,16 @@ Computer Science Engineering student interested in building practical, scalable 
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **Tools & Platforms**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hritvik-tayal)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/hritviktayal)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hritviktayal74@gmail.com)
